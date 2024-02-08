@@ -28,3 +28,6 @@ Building an AI-powered chatbot is an iterative process. You continuously fine-tu
 Behold the model's response! Witness how GPT-4 comprehends matrix tables within PDFs, delivering precise and accurate insights. Here is an example. 
 
 ![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/response.png)
+
+
+# Use Cases
