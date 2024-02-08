@@ -11,7 +11,7 @@ Imagine you're tasked with developing a chatbot capable of providing concise sum
 ![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/Promptflow.png)
 
 1. Setting Up the Environment:
-The first step involves creating PromptFlow in [https://ai.azure.com/](Azure AI Studio)
+The first step involves creating PromptFlow in [Azure AI Studio](https://ai.azure.com/)
 
 2. Defining the Task and Prompt:
 With PromptFlow, you define your task and prompts that guide the model's responses. In our case, the task is to get the answer from the articl and summarizing it.
