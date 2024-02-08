@@ -10,19 +10,19 @@ Imagine you're tasked with developing a chatbot capable of providing concise sum
 
 ![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/Promptflow.png)
 
-1. Setting Up the Environment:
+1. **Setting Up the Environment:**
 The first step involves creating PromptFlow in [Azure AI Studio](https://ai.azure.com/)
 
-2. Defining the Task and Prompt:
+2. **Defining the Task and Prompt:**
 With PromptFlow, you define your task and prompts that guide the model's responses. In our case, the task is to get the answer from the articl and summarizing it.
 
-3. Leveraging Vector Indexing:
+3. **Leveraging Vector Indexing:**
 Vector indexing is a powerful technique that allows the chatbot to understand the context of the user's query and retrieve relevant information efficiently. By embedding both the query and the articles into high-dimensional vectors, PromptFlow facilitates accurate matching and retrieval.
 
-4. Implementing Summarization:
+4. **Implementing Summarization:**
 Once the relevant articles are retrieved, the chatbot utilizes OpenAI's summarization capabilities to generate concise summaries. Leveraging advanced natural language processing techniques, the summaries are crafted to capture the essence of the original articles accurately.
 
-5. Iterative Development and Fine-Tuning:
+5. **Iterative Development and Fine-Tuning:**
 Building an AI-powered chatbot is an iterative process. You continuously fine-tune the model based on user feedback and performance metrics. PromptFlow's flexibility allows you to adjust parameters, tweak prompts, and retrain the model seamlessly.
 
 Behold the model's response! Witness how GPT-4 comprehends matrix tables within PDFs, delivering precise and accurate insights. Here is an example. 
