@@ -31,14 +31,14 @@ Behold the model's response! Witness how GPT-4 comprehends matrix tables within 
 
 
 # Use Cases
-Financial Analysis: GPT-4 can analyze complex financial reports stored in PDF format, extracting key data from matrix tables to aid in investment decision-making, risk assessment, and budget planning.
+* Financial Analysis: GPT-4 can analyze complex financial reports stored in PDF format, extracting key data from matrix tables to aid in investment decision-making, risk assessment, and budget planning.
 
-Academic Research: Researchers can utilize GPT-4 to parse through scientific papers containing matrix tables, helping them quickly identify relevant findings, statistical trends, and experimental results.
+* Academic Research: Researchers can utilize GPT-4 to parse through scientific papers containing matrix tables, helping them quickly identify relevant findings, statistical trends, and experimental results.
 
-Business Intelligence: Companies can leverage GPT-4 to extract actionable insights from PDF reports, such as sales figures, market trends, and performance metrics presented in matrix format, facilitating strategic decision-making and forecasting.
+* Business Intelligence: Companies can leverage GPT-4 to extract actionable insights from PDF reports, such as sales figures, market trends, and performance metrics presented in matrix format, facilitating strategic decision-making and forecasting.
 
-Healthcare Data Interpretation: GPT-4 can assist healthcare professionals in analyzing medical records stored in PDF files, extracting patient data from matrix tables to support diagnosis, treatment planning, and research endeavors.
+* Healthcare Data Interpretation: GPT-4 can assist healthcare professionals in analyzing medical records stored in PDF files, extracting patient data from matrix tables to support diagnosis, treatment planning, and research endeavors.
 
-Legal Document Analysis: Legal practitioners can benefit from GPT-4's ability to extract pertinent information from PDF contracts, agreements, and court documents presented in matrix tables, streamlining the review process and improving case analysis.
+* Legal Document Analysis: Legal practitioners can benefit from GPT-4's ability to extract pertinent information from PDF contracts, agreements, and court documents presented in matrix tables, streamlining the review process and improving case analysis.
 
 These user cases demonstrate how GPT-4's proficiency in understanding matrix tables within PDFs can revolutionize various industries, enhancing efficiency, accuracy, and decision-making capabilities.
