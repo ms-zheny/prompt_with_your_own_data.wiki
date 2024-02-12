@@ -8,7 +8,7 @@ PromptFlow is a powerful toolkit that simplifies the process of building AI-powe
 ## The Journey of Building a Chatbot:
 Imagine you're tasked with developing a chatbot capable of providing concise summaries of articles based on user queries. You decide to use PromptFlow due to its versatility and ease of use. Here's how you go about it:
 
-![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/Promptflow.png)
+![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/documents/Promptflow.png)
 
 1. **Setting Up the Environment:**
 The first step involves creating PromptFlow in [Azure AI Studio](https://ai.azure.com/)
@@ -27,7 +27,7 @@ Building an AI-powered chatbot is an iterative process. You continuously fine-tu
 
 Behold the model's response! Witness how GPT-4 comprehends matrix tables within PDFs, delivering precise and accurate insights. Here is an example. 
 
-![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/response.png)
+![](https://github.com/ms-zheny/prompt_with_your_own_data/blob/main/documents/response.png)
 
 
 # Use Cases
